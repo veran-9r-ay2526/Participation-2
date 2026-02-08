@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participation2: Visitor Log Application</title>
+</head>
+<body>
+<h1 id="welcomeSign">Visitor Loading...</h1>
+<p id="Status"> Status: Unknown</p>
+
+<script>
+    // Set the variables 
+    let firstName = "super";
+    let lastName = "student";
+    let fullName = firstName + lastName;
+
+    // Add pop up
+    window.alert("Welcome" + " " + fullName + "!" );
+    document.getElementById('welcomeSign').innerHTML="Welcome" + " "+ fullName + "!";
+
+    // Change Status
+    document.getElementById('Status').innerHTML="Status: Online";
+</script>
+</body>
+</html>
